@@ -1,0 +1,125 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Austin Resource Directory</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            line-height: 1.6;
+            margin: 0;
+            padding: 20px;
+            background-color: #f4f4f9;
+            color: #333;
+        }
+        header {
+            text-align: center;
+            padding: 20px;
+            background: #004080;
+            color: white;
+            border-radius: 8px;
+            margin-bottom: 20px;
+        }
+        h1 { margin: 0; font-size: 24px; }
+        h2 { color: #004080; border-bottom: 2px solid #004080; padding-bottom: 5px; margin-top: 30px; }
+        .grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fill, minmax(300px, 1fr));
+            gap: 20px;
+        }
+        .card {
+            background: white;
+            padding: 15px;
+            border-radius: 8px;
+            box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+        }
+        .card h3 { margin-top: 0; color: #222; font-size: 18px; }
+        .card p { margin: 5px 0; font-size: 14px; }
+        .label { font-weight: bold; color: #555; }
+    </style>
+</head>
+<body>
+
+<header>
+    <h1>Austin Reentry, Unhoused, & Health Support Directory</h1>
+    <p>A localized resource list for community assistance</p>
+</header>
+
+<!-- HEALTH & TESTING -->
+<h2>Health & Testing Services</h2>
+<div class="grid">
+    <div class="card">
+        <h3>AHF Healthcare Center</h3>
+        <p><span class="label">Address:</span> 2927 Guadalupe St, Austin, TX 78705</p>
+        <p><span class="label">Phone:</span> (512) 640-3100</p>
+    </div>
+    <div class="card">
+        <h3>ASHwell Sexual Health + Wellness</h3>
+        <p><span class="label">Address:</span> 3100 Red River St, Ste 3, Austin, TX 78705</p>
+        <p><span class="label">Phone:</span> (512) 900-3116</p>
+    </div>
+    <div class="card">
+        <h3>Vivent Health</h3>
+        <p><span class="label">Address:</span> 104 E Highland Mall Blvd, Ste 100, Austin, TX 78752</p>
+        <p><span class="label">Phone:</span> (512) 458-2437</p>
+    </div>
+</div>
+
+<!-- MENTAL HEALTH -->
+<h2>Mental Health & Behavioral Support</h2>
+<div class="grid">
+    <div class="card">
+        <h3>Integral Care (Psychiatric Emergency)</h3>
+        <p><span class="label">Address:</span> 1165 Airport Blvd, Austin, TX 78702</p>
+        <p><span class="label">Phone:</span> (512) 472-4357</p>
+    </div>
+    <div class="card">
+        <h3>Communities for Recovery</h3>
+        <p><span class="label">Address:</span> 4110 Guadalupe St, Austin, TX 78751</p>
+        <p><span class="label">Phone:</span> (512) 758-7686</p>
+    </div>
+</div>
+
+<!-- HOMELESSNESS NAVIGATION -->
+<h2>Homelessness Navigation & Immediate Needs</h2>
+<div class="grid">
+    <div class="card">
+        <h3>Sunrise Homeless Navigation Center</h3>
+        <p><span class="label">Address:</span> 4430 Menchaca Rd, Austin, TX 78745</p>
+        <p><span class="label">Phone:</span> (512) 368-2685</p>
+    </div>
+    <div class="card">
+        <h3>Trinity Center Austin</h3>
+        <p><span class="label">Address:</span> 304 E 7th St, Austin, TX 78701</p>
+        <p><span class="label">Phone:</span> (512) 610-3542</p>
+    </div>
+    <div class="card">
+        <h3>The Charlie Center</h3>
+        <p><span class="label">Address:</span> 12600 N Lamar Blvd, Austin, TX 78753</p>
+        <p><span class="label">Phone:</span> (512) 538-5182</p>
+    </div>
+</div>
+
+<!-- FAMILY & SENIOR -->
+<h2>Family & Senior Stabilization</h2>
+<div class="grid">
+    <div class="card">
+        <h3>Family Eldercare</h3>
+        <p><span class="label">Address:</span> 1700 Rutherford Ln, Austin, TX 78754</p>
+        <p><span class="label">Phone:</span> (512) 450-0844</p>
+    </div>
+    <div class="card">
+        <h3>The Salvation Army Rathgeber Center</h3>
+        <p><span class="label">Address:</span> 4613 Tannehill Ln Bldg 1, Austin, TX 78721</p>
+        <p><span class="label">Phone:</span> (737) 256-6926</p>
+    </div>
+    <div class="card">
+        <h3>Endeavors (Austin Office)</h3>
+        <p><span class="label">Address:</span> 2211 S I-35 Frontage Rd, Austin, TX 78741</p>
+        <p><span class="label">Phone:</span> (210) 431-6466</p>
+    </div>
+</div>
+
+</body>
+</html>
